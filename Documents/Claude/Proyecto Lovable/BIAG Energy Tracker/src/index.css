@@ -1,0 +1,94 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 210 20% 97%;
+    --foreground: 215 30% 15%;
+
+    --card: 0 0% 100%;
+    --card-foreground: 215 30% 15%;
+
+    --popover: 0 0% 100%;
+    --popover-foreground: 215 30% 15%;
+
+    --primary: 158 100% 38%;
+    --primary-foreground: 0 0% 100%;
+
+    --primary-soft: 162 78% 93%;
+    --primary-soft-foreground: 158 60% 22%;
+
+    --secondary: 210 20% 94%;
+    --secondary-foreground: 215 30% 20%;
+
+    --muted: 210 20% 95%;
+    --muted-foreground: 215 16% 45%;
+
+    --accent: 162 78% 93%;
+    --accent-foreground: 158 60% 22%;
+
+    --destructive: 0 84% 60%;
+    --destructive-foreground: 0 0% 100%;
+
+    --warning: 38 92% 50%;
+    --warning-foreground: 0 0% 100%;
+
+    --info: 217 91% 60%;
+    --info-foreground: 0 0% 100%;
+
+    --border: 215 20% 90%;
+    --input: 215 20% 90%;
+    --ring: 158 100% 38%;
+
+    --radius: 0.625rem;
+
+    /* Sidebar — fixed dark navy */
+    --sidebar-background: 213 53% 11%;
+    --sidebar-foreground: 210 30% 88%;
+    --sidebar-primary: 158 100% 38%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 213 40% 18%;
+    --sidebar-accent-foreground: 0 0% 100%;
+    --sidebar-border: 213 30% 18%;
+    --sidebar-ring: 158 100% 38%;
+  }
+
+  .dark {
+    --background: 213 53% 11%;
+    --foreground: 210 30% 95%;
+    --card: 213 40% 14%;
+    --card-foreground: 210 30% 95%;
+    --popover: 213 40% 14%;
+    --popover-foreground: 210 30% 95%;
+    --primary: 158 100% 38%;
+    --primary-foreground: 0 0% 100%;
+    --secondary: 213 30% 18%;
+    --secondary-foreground: 210 30% 95%;
+    --muted: 213 30% 18%;
+    --muted-foreground: 215 16% 65%;
+    --accent: 158 60% 22%;
+    --accent-foreground: 162 78% 93%;
+    --destructive: 0 62% 45%;
+    --destructive-foreground: 210 30% 95%;
+    --border: 213 30% 22%;
+    --input: 213 30% 22%;
+    --ring: 158 100% 38%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply bg-background text-foreground;
+    font-family: 'Inter', 'Segoe UI', system-ui, -apple-system, sans-serif;
+    font-feature-settings: "cv02","cv03","cv04","cv11";
+  }
+}
+
+@media print {
+  .no-print { display: none !important; }
+  body { background: white !important; }
+}
